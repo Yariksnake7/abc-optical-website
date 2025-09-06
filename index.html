@@ -6,7 +6,378 @@
     <title>ABC Optical - Professional Eye Care Services</title>
     <meta name="description" content="ABC Optical - Brisbane's leading optical store specializing in children's eye care. Professional optometrists, comprehensive services, and quality eyewear.">
     <meta name="keywords" content="optical, optometrist, eye care, children, Brisbane, glasses, contact lenses, eye examination">
-    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #ffffff;
+            font-size: 16px;
+        }
+
+        /* Typography */
+        h1 {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        h2 {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 1.5rem;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            font-size: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        a {
+            color: #2c5aa0;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Navigation Styles */
+        nav {
+            background-color: #2c5aa0;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            height: 70px;
+        }
+
+        .nav-container > * {
+            display: inline-block;
+            vertical-align: middle;
+        }
+
+        .logo {
+            width: 30%;
+        }
+
+        .nav-menu {
+            width: 65%;
+            text-align: right;
+            list-style: none;
+        }
+
+        .logo h1 {
+            color: #ffffff;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .nav-menu li {
+            display: inline-block;
+            margin-left: 30px;
+        }
+
+        .nav-menu a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-menu a:hover {
+            color: #ffd700;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(44, 90, 160, 0.8), rgba(44, 90, 160, 0.8)), 
+                        #2c5aa0;
+            height: 100vh;
+            text-align: center;
+            color: #ffffff;
+            margin-top: 70px;
+            padding: 200px 20px;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero-content h2 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .hero-content p {
+            font-size: 24px;
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: #ffd700;
+            color: #2c5aa0;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 18px;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background-color: #ffed4e;
+        }
+
+        /* About Section */
+        .about {
+            background-color: #f8f9fa;
+            padding: 80px 0;
+        }
+
+        .about h2 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 40px;
+            color: #2c5aa0;
+        }
+
+        .about p {
+            font-size: 18px;
+            line-height: 1.8;
+            max-width: 800px;
+            margin: 0 auto 20px;
+            text-align: center;
+        }
+
+        /* Services Section */
+        .services {
+            background-color: #ffffff;
+            padding: 80px 0;
+        }
+
+        .services h2 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 50px;
+            color: #2c5aa0;
+        }
+
+        .services-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        .service-item {
+            display: inline-block;
+            width: 30%;
+            margin: 1.5%;
+            vertical-align: top;
+            background-color: #f8f9fa;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .service-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-item h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: #2c5aa0;
+        }
+
+        .service-item p {
+            font-size: 16px;
+            color: #666;
+        }
+
+        /* Specialization Section */
+        .specialization {
+            background-color: #f8f9fa;
+            padding: 80px 0;
+        }
+
+        .specialization h2 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 50px;
+            color: #2c5aa0;
+        }
+
+        .specialization-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .specialization-text h3 {
+            color: #2c5aa0;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        .specialization-text p {
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        /* Contact Section */
+        .contact {
+            background-color: #2c5aa0;
+            color: #ffffff;
+            padding: 80px 0;
+        }
+
+        .contact h2 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 50px;
+        }
+
+        .contact-details {
+            max-width: 600px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .contact-details h3 {
+            font-size: 24px;
+            margin: 30px 0 15px;
+            color: #ffd700;
+        }
+
+        .contact-details p {
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        .contact-details a {
+            color: #ffd700;
+            text-decoration: none;
+        }
+
+        .contact-details a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1a3d6b;
+            color: #ffffff;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-container {
+                height: auto;
+                padding: 15px 20px;
+                text-align: center;
+            }
+            
+            .logo {
+                width: 100%;
+                margin-bottom: 15px;
+            }
+            
+            .nav-menu {
+                width: 100%;
+                text-align: center;
+            }
+            
+            .nav-menu li {
+                display: block;
+                margin: 10px 0;
+            }
+            
+            .hero-content h2 {
+                font-size: 32px;
+            }
+            
+            .hero-content p {
+                font-size: 18px;
+            }
+            
+            .about h2,
+            .services h2,
+            .specialization h2,
+            .contact h2 {
+                font-size: 28px;
+            }
+            
+            .service-item {
+                width: 100%;
+                margin: 10px 0;
+                display: block;
+            }
+            
+            .hero {
+                margin-top: 120px;
+                padding: 100px 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-content h2 {
+                font-size: 24px;
+            }
+            
+            .hero-content p {
+                font-size: 16px;
+            }
+            
+            .nav-menu li {
+                margin: 5px 0;
+            }
+            
+            .service-item {
+                padding: 15px;
+            }
+        }
+    </style>
 </head>
 <body>
     <!-- Navigation -->
